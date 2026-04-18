@@ -1,0 +1,8 @@
+/.deps/
+/build/
+/dist/
+*.class
+*.jar
+*.log
+.DS_Store
+Thumbs.db

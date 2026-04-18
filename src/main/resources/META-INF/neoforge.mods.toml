@@ -1,0 +1,43 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "aeronautics_bundled_ru"
+version = "1.0.2-addon.2"
+displayName = "Create Aeronautics Bundled Russian Translation"
+logoFile = "aeronautics_bundled_ru.png"
+authors = "hack337"
+description = '''
+Полный русификатор для Create Aeronautics Bundled 1.0.2 на Minecraft 1.21.1.
+
+Этот аддон ставится как отдельный мод рядом с оригинальным bundled-jar и не требует патча исходного файла. Внутри уже включены русские переводы для всех вложенных модов сборки: Aeronautics, Simulated и Offroad.
+
+Помимо обычных lang-ключей, аддон переводит и часть хардкодных Ponder-подсказок, которые в оригинале не подхватываются обычным ресурспаком. За это отвечает клиентский mixin-хук, поэтому перевод работает как для названий предметов и блоков, так и для значительной части внутриигровых обучающих сцен.
+
+Подходит для использования в сборках, где нужен отдельный мод-русификатор без замены оригинального Create Aeronautics Bundled.
+'''
+
+[[mixins]]
+config = "aeronautics_bundled_ru.mixins.json"
+
+[[dependencies.aeronautics_bundled_ru]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.219,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aeronautics_bundled_ru]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aeronautics_bundled_ru]]
+modId = "aeronautics_bundled"
+type = "required"
+versionRange = "[1.0.2,)"
+ordering = "AFTER"
+side = "BOTH"
